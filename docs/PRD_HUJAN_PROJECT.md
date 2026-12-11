@@ -7,9 +7,9 @@
 **Produk:** HUJAN PROJECT -- Event Organizer & Creative Production\
 **Platform:** Website\
 **Pemilik/Organisasi Produk:** HUJAN PROJECT BY ABI PICTURE\
-**Penyusun:** \[Nama Mahasiswa\]\
-**Mata Kuliah:** \[Nama Mata Kuliah\]\
-**Tanggal:** \[Tanggal Penyusunan\]
+**Penyusun:** \[ALIF PUTRA FIRMANSYAH\]\
+**Mata Kuliah:** \[PEMOGRAMAN BERBASIS WEB\]\
+**Tanggal:** \[11 DESEMBER 2026\]
 
 ------------------------------------------------------------------------
 
