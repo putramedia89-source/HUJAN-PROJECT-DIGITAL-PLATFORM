@@ -6,8 +6,8 @@
 **Status:** Draft rancangan akademik\
 **Dokumen terkait:** PRD HUJAN PROJECT versi 1.0\
 **Produk:** HUJAN PROJECT -- Event Organizer & Creative Production\
-**Penyusun:** \[Nama Mahasiswa\]\
-**Tanggal:** \[Tanggal Penyusunan\]
+**Penyusun:** \[ALIF PUTRA FIRMANSYAH\]\
+**Tanggal:** \[11 DESEMBER 2026\]
 
 ------------------------------------------------------------------------
 
